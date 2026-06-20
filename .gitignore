@@ -1,0 +1,44 @@
+# --- Données (jamais committées : volumineuses + potentiellement sensibles) ---
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xls
+data/processed/*.csv
+data/processed/*.xlsx
+
+# On garde les dossiers visibles via des fichiers .gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- Rapports générés par le pipeline ---
+reports/*.csv
+reports/*.md
+!reports/.gitkeep
+
+# --- Environnements Python ---
+.venv/
+venv/
+env/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*.so
+
+# --- Streamlit cache ---
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Fichiers temporaires du script 10 ---
+data/processed/cleaned_tmp_*.csv
+
+# --- Logs ---
+*.log
